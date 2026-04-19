@@ -1,0 +1,29 @@
+# dont push the raw dataset - its 90MB+ and publicly available
+data/
+
+# mac junk
+.DS_Store
+__pycache__/
+*.pyc
+
+# spark logs and temp files
+*.log
+metastore_db/
+derby.log
+spark-warehouse/
+
+# output files get regenerated
+output/
+
+# internal handoff docs the prof doesnt need to see
+docs/CLASSMATE_HANDOFF.md
+docs/MANUAL_STEPS_REQUIRED.md
+docs/FINAL_SUBMISSION_CHECKLIST.md
+docs/PROPOSAL_ALIGNMENT.md
+docs/TermProject_FA.docx
+docs/HARSC_Cloud_Run_Addendum_Template.md
+docs/HARSC_Cloud_Run_Addendum_Template.docx
+docs/HARSC_Presentation_Outline.md
+docs/HARSC_Presentation_Outline.docx
+docs/README.md
+scripts/package_submission.sh
